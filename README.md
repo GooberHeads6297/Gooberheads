@@ -19,12 +19,3 @@ npm run dev
 - [Lightning Manager](https://github.com/GooberHeads6297/Lightning-Manager)
 - [Doom shareware offline HTML](https://gooberheads6297.github.io/Doom-Shareware-offline-html/)
 
-## Publish
-
-This site is meant to be the user page at `https://gooberheads6297.github.io/`.
-
-1. Create a public repository named exactly `GooberHeads6297.github.io`.
-2. Push the `main` branch.
-3. In the repository, open **Settings → Pages** and set the source to **GitHub Actions**.
-
-The workflow in `.github/workflows/pages.yml` builds the Vite app and deploys `dist`.
